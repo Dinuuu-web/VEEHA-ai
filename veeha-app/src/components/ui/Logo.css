@@ -1,0 +1,98 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+}
+
+.logo-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.logo-text {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.5px;
+  margin-left: 2px;
+}
+
+.logo-v {
+  color: var(--primary-accent);
+}
+
+.logo-e, .logo-h {
+  color: var(--primary-accent-dark);
+}
+
+.logo-a {
+  color: var(--text-primary);
+}
+
+.logo-dot {
+  color: var(--text-secondary);
+}
+
+.logo-ai {
+  color: var(--primary-accent);
+}
+
+/* Size variations */
+.logo-small .logo-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.logo-small .logo-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.logo-small .logo-text {
+  font-size: var(--font-size-md);
+}
+
+.logo-large .logo-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.logo-large .logo-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.logo-large .logo-text {
+  font-size: var(--font-size-xl);
+}
+
+/* Icon-only variant */
+.logo.icon-only .logo-text {
+  display: none;
+}
+
+/* Hover effects */
+.logo:hover {
+  opacity: 0.9;
+}
+
+.logo:hover .logo-v,
+.logo:hover .logo-e,
+.logo:hover .logo-h,
+.logo:hover .logo-ai {
+  color: var(--primary-accent-dark);
+}

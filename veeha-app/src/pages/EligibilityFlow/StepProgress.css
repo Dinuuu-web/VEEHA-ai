@@ -1,0 +1,109 @@
+.step-progress {
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.steps-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-md);
+  position: relative;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.step:not(:last-child) {
+  margin-right: 1rem;
+}
+
+.step-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--gray-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-xs);
+  transition: var(--transition-normal);
+  z-index: 2;
+}
+
+.step-number {
+  font-weight: var(--font-weight-bold);
+  color: var(--text-secondary);
+}
+
+.step-check {
+  font-weight: var(--font-weight-bold);
+  color: var(--success);
+}
+
+.step.active .step-circle {
+  background: var(--primary-accent);
+  color: var(--white);
+}
+
+.step.completed .step-circle {
+  background: var(--success);
+  color: var(--white);
+}
+
+.step-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.step.active .step-label {
+  color: var(--primary-accent);
+}
+
+.step.completed .step-label {
+  color: var(--success);
+}
+
+.progress-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--gray-light);
+  border-radius: var(--radius-full);
+  top: 20px;
+  z-index: 1;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-accent), var(--success));
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+  min-width: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .steps-container {
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .step-circle {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .step-label {
+    font-size: var(--font-size-xs);
+  }
+}

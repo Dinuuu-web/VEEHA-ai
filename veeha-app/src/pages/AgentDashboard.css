@@ -1,0 +1,160 @@
+.agent-dashboard {
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  padding: var(--spacing-lg) 0;
+}
+
+.page-title {
+  font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xl);
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-lg);
+  text-align: left;
+}
+
+.stat-icon {
+  font-size: var(--font-size-xxxl);
+  margin-right: var(--spacing-md);
+}
+
+.stat-info h3 {
+  margin: 0 0 var(--spacing-xs) 0;
+  font-size: var(--font-size-md);
+  color: var(--text-secondary);
+}
+
+.stat-value {
+  margin: 0;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+}
+
+.dashboard-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.distribution-card .card-content {
+  padding: var(--spacing-lg);
+}
+
+.status-distribution {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.status-item {
+  width: 100%;
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xs);
+}
+
+.status-label {
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+.status-count {
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+  background: var(--gray-light);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-md);
+  min-width: 40px;
+  text-align: center;
+}
+
+.status-progress {
+  width: 100%;
+  height: 8px;
+  background-color: var(--gray-light);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  position: relative;
+}
+
+.status-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+  min-width: 0;
+}
+
+.certification-card .card-content {
+  padding: var(--spacing-lg);
+}
+
+.certification-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.certification-info {
+  text-align: center;
+}
+
+.certification-info h3 {
+  margin: 0 0 var(--spacing-sm) 0;
+  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+}
+
+.certification-status {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  display: inline-block;
+}
+
+.certification-status.complete {
+  background: rgba(76, 175, 80, 0.1);
+  color: var(--success);
+}
+
+.certification-status.inprogress {
+  background: rgba(255, 152, 0, 0.1);
+  color: var(--warning);
+}
+
+.certification-progress {
+  width: 100%;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .status-header {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    align-items: flex-start;
+  }
+  
+  .certification-content {
+    text-align: center;
+  }
+}

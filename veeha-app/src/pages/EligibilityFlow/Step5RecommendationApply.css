@@ -1,0 +1,130 @@
+.step5-recommendation-apply {
+  width: 100%;
+}
+
+.step-description {
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.recommendation-item {
+  text-align: center;
+  padding: var(--spacing-lg);
+  background: var(--gray-light);
+  border-radius: var(--radius-md);
+}
+
+.recommendation-item h3 {
+  margin: 0 0 var(--spacing-sm) 0;
+  color: var(--text-primary);
+  font-size: var(--font-size-md);
+}
+
+.recommendation-value {
+  margin: 0 0 var(--spacing-xs) 0;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-accent);
+}
+
+.recommendation-note {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.fee-comparison {
+  margin-bottom: var(--spacing-xl);
+}
+
+.fee-comparison h3 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.comparison-item {
+  text-align: center;
+  padding: var(--spacing-lg);
+  background: var(--gray-light);
+  border-radius: var(--radius-md);
+}
+
+.comparison-item.savings {
+  background: linear-gradient(135deg, var(--success), var(--primary-accent));
+  color: var(--White);
+}
+
+.comparison-item h4 {
+  margin: 0 0 var(--spacing-xs) 0;
+  color: var(--text-primary);
+  font-size: var(--font-size-md);
+}
+
+.fee-value {
+  margin: 0 0 var(--spacing-xs) 0;
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-secondary);
+}
+
+.fee-amount {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+}
+
+.savings-amount {
+  color: var(--White) !important;
+  font-size: var(--font-size-xl);
+}
+
+.risk-advisory {
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: var(--gray-light);
+  border-radius: var(--radius-md);
+}
+
+.risk-advisory h3 {
+  margin: 0 0 var(--spacing-sm) 0;
+  color: var(--text-primary);
+}
+
+.risk-advisory p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.step-actions {
+  text-align: center;
+  margin-top: var(--spacing-xl);
+}
+
+.btn-large {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--font-size-lg);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .recommendation-grid,
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+}
